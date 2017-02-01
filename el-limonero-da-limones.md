@@ -3,3 +3,5 @@ Esto se una prueba de cualquier usuario puede añadir una nueva pagina (para nad
 El admin puede editar la pagina 
 
 El invitado tambien puede editar la pagina e incluso eliminarla muahahaha (risa maligna)
+
+Borrame esto si te atreves
