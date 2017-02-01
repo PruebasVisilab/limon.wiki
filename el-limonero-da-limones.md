@@ -4,4 +4,4 @@ El admin puede editar la pagina
 
 El invitado tambien puede editar la pagina e incluso eliminarla muahahaha (risa maligna)
 
-Borrame esto si te atreves
+Te lo he borrado jeje
