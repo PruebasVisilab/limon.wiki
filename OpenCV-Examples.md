@@ -9,8 +9,8 @@ The tests for OpenCV 1.0 can be found in the repository "Platform Software/myria
 This application runs several examples using the OpenCV library. In most cases, the user needs to check the results saved in the SD card. Assertions check some common execution errors.   
   
 The contents of the testFiles folder (OpenCVTests) must be copied to the SD card (/mnt/sdcard/) resulting in mnt/sdcard/OpenCVTests. 
-
-
+  
+# List of examples  
   
 1. Canny edge detector  
    1. Files required:  
@@ -52,6 +52,40 @@ The contents of the testFiles folder (OpenCVTests) must be copied to the SD card
       - /mnt/sdcard/OpenCVTests/data/pic[n].png ([n]={1,2,3,4,5,6})  
    1. Output:  
       - /mnt/sdcard/OpenCVTests/results/squares/ResultSquarespic[n].png ([n]={1,2,3,4,5,6})  
-1. Watershed
+1. Watershed  
+   1. Files required:  
+      - /mnt/sdcard/OpenCVTests/data/fruits.png  
+   1. Output:
+      - /mnt/sdcard/OpenCVTests/results/resultWatershed.png  
+1. Morphological Operations  
+   1. Files required:  
+      - /mnt/sdcard/OpenCVTests/data/baboon.png  
+   1. Output:  
+      - /mnt/sdcard/OpenCVTests/results/morphology/baboon_E_OC.png  
+      - /mnt/sdcard/OpenCVTests/results/morphology/baboon_E_ED.png  
+      - /mnt/sdcard/OpenCVTests/results/morphology/baboon_R_OC.png  
+      - /mnt/sdcard/OpenCVTests/results/morphology/baboon_R_ED.png  
+      - /mnt/sdcard/OpenCVTests/results/morphology/baboon_C_OC.png  
+      - /mnt/sdcard/OpenCVTests/results/morphology/baboon_C_ED.png  
+1. Fourier  
+   1. Files required:  
+      - /mnt/sdcard/OpenCVTests/data/suit.png  
+   1. Output:  
+      - /mnt/sdcard/OpenCVTests/results/dftres2.png  
+1. Inpainting  
+   1. Files required:  
+      - /mnt/sdcard/OpenCVTests/data/lena.png  
+   1. Output:  
+      - /mnt/sdcard/OpenCVTests/results/inpainted.png  
+1. Min Area Rectangle  
+   1. Output:  
+      - /mnt/sdcard/OpenCVTests/results/rectCircle.png  
+1. Lucas Kanade  
+   1. Files required:  
+      - /mnt/sdcard/OpenCVTests/data/suit.png  
+   1. Output:  
+      - /mnt/sdcard/OpenCVTests/results/LKDemo.png  
+
+
 
        
