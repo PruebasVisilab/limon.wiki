@@ -31,9 +31,19 @@ OpenCV is a computer vision library designed for computational efficiency and wi
   
 ![opencvCloud](https://github.com/PruebasVisilab/limon/blob/master/img/openCVcloud.png)
 
-[Read more](https://github.com/PruebasVisilab/limon/wiki/Home/)  
+[Read more](https://github.com/PruebasVisilab/limon/wiki/OpenCV)  
   
 # OpenCV Examples  
+  
+This application runs several examples using the OpenCV library. In most cases, the user needs to check the results saved in the SD card. Assertions check some common execution errors.
+  
+The contents of the testFiles folder (OpenCVTests) must be copied to the SD card (/mnt/sdcard/) resulting in mnt/sdcard/OpenCVTests. Demo video:  
+  
+[![ScreenShot](https://github.com/PruebasVisilab/limon/blob/master/img/canny.png)](https://www.flickr.com/photos/132007111@N03/25154115683/in/album-72157663571622754/)  
+  
+[Read more](https://github.com/PruebasVisilab/limon/wiki/OpenCV)  
+  
+
   
 
 
