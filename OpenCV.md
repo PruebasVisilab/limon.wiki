@@ -82,11 +82,21 @@ def process_image():
   return json.dumps({"width" : width, "height" : height})
 ```  
   
-If the server is running, it is possible to check its functionality using the well-known command line utility curl. The following are the commands to test both examples, sending an URL of a picture and sending the image file:  
+If the server is running, it is possible to check its functionality using the well-known command line utility _curl_. The following are the commands to test both examples, sending an URL of a picture and sending the image file:  
   
 URL:  
-  
-  
+```
+curl -F url=http://example.com/image.jpg 
+http://username.pythonanywhere.com/appname/default/image_dimensions
+``` 
 Image:  
+```
+curl -v -X POST "http://eottest.pythonanywhere.com/opencvdemo/default/process_image" -F imagen=@fichero_imagen.jpg
+```  
+  
+## Creating your own server  
+  
+It is also possible to create your own server using, for example, Python, Django and any OpenCV version, application or library (an example can be seen [here](http://www.pyimagesearch.com/2015/05/11/creating-a-face-detection-api-with-python-and-opencv-in-just-5-minutes/)).
+
 
 
