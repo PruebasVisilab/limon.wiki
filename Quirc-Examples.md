@@ -59,6 +59,93 @@ UART: ----------------
   
 ## Test 3  
   
+Just as Test 1, in Test 3 we will use an image without margins and its content will be a unique QR Code. As opposed to Test 1, the test image size is 500 x 500 px. Test 3 has as its objective to verify if Myriad can use Quirc library to decode images with this size.  
+  
+Files required:   
+- File: /mnt/sdcard/QuircTest/Test500x500.png   
+![test3](https://github.com/PruebasVisilab/limon/blob/master/img/test3.png)  
+  
+The output is:  
+  
+UART: Test 3    
+UART: num_codes: 1   
+UART: Data: EoT 500 x 500 px   
+UART: ----------------  
+  
+# Test 4  
+  
+The previous tests used images without rotation. Therefore, the main purpose is to check if Quirc library can decode rotated QR codes. In this case, the image size is 300 x 300 px.  
+  
+Files required:  
+- File: /mnt/sdcard/QuircTest/TestRotated.png  
+![test4](https://github.com/PruebasVisilab/limon/blob/master/img/test4.png)  
+  
+The output of Test 4 is:  
+  
+UART: Test 4   
+UART: num_codes: 1   
+UART: Data: Rotated Code EoT   
+UART: ----------------  
+  
+# Test 5  
+  
+Test 5 is an expansion of Test 4. Once again, the QR Code is rotated, but in Test 5 rotation is greater than Test 4. Test 5 has as its objective to verify if rotation affects the recognition and decoding.  
+  
+Files required:  
+- File: /mnt/sdcard/QuircTest/TestRotatedError.png  
+The image size is 225 x 225 px.  
+![test5](https://github.com/PruebasVisilab/limon/blob/master/img/test5.png)  
+  
+The output is:  
+  
+UART: Test 5     
+UART: num_codes: 1   
+UART: Data: ECC failure   
+UART: ----------------  
+  
+Even though the example recognizes a QR Code, Quirc library cannot decode it.  
+  
+# Test 6  
+  
+In this test, the QR Code will be red. The main objective is to check if Quirc library can recognize different colors. The image size is 50 x 50 px.  
+  
+Files required:  
+- File: /mnt/sdcard/QuircTest/TestRedCode.png  
+  
+![test6](https://github.com/PruebasVisilab/limon/blob/master/img/test6.png)  
+  
+The output is:  
+  
+UART: Test 6   
+UART: num_codes: 1    
+UART: Data: Red Code EoT   
+UART: ----------------  
+  
+# Test 7  
+  
+This test aims at verifying that the Quirc port can recognize and decode several codes in the same image. The test image contains two QR Codes, one is rotated.  
+  
+Files required:  
+- File: /mnt/sdcard/QuircTest/TestTwoQR.png  
+The image size is 400 x 300 px.  
+  
+![test7](https://github.com/PruebasVisilab/limon/blob/master/img/test7.png)  
+  
+The output of Test 7 is:  
+  
+UART: Test 7   
+UART: num_codes: 2   
+UART: Data: EoT Data: http://eyesofthings.eu/   
+UART: ----------------  
+  
+# Test 8  
+  
+
+
+  
+
+
+
 
 
   
