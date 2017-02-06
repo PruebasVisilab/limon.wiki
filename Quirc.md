@@ -1,7 +1,7 @@
-1. [Introduction]()  
-1. [Limitations]()  
-1. [Dependences]()  
-1. [Licensing]()  
+1. [Introduction](https://github.com/PruebasVisilab/limon/wiki/Quirc#introduction)  
+1. [Limitations](https://github.com/PruebasVisilab/limon/wiki/Quirc#limitations)  
+1. [Dependences](https://github.com/PruebasVisilab/limon/wiki/Quirc#dependences)  
+1. [Licensing](https://github.com/PruebasVisilab/limon/wiki/Quirc#licensing)  
   
 # Introduction  
   
