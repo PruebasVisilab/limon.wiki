@@ -1,9 +1,9 @@
-1. [Introduction](https://github.com/PruebasVisilab/limon/wiki/Optical-flow/_edit#introduction)  
-1. [OpenCV iterative version](https://github.com/PruebasVisilab/limon/wiki/Optical-flow/_edit#opencv-iterative-version)  
-1. [Example's explanation](https://github.com/PruebasVisilab/limon/wiki/Optical-flow/_edit#examples-explanation)
-1. [Demo videos](https://github.com/PruebasVisilab/limon/wiki/Optical-flow/_edit#demo-videos) 
-   1. [LK optical flow](https://github.com/PruebasVisilab/limon/wiki/Optical-flow/_edit#lk-optical-flow)  
-   1. [LK optical flow (optimized)](https://github.com/PruebasVisilab/limon/wiki/Optical-flow/_edit#lk-optical-flow-optimized) 
+1. [Introduction](https://github.com/PruebasVisilab/limon/wiki/Optical-flow#introduction)  
+1. [OpenCV iterative version](https://github.com/PruebasVisilab/limon/wiki/Optical-flow#opencv-iterative-version)  
+1. [Example's explanation](https://github.com/PruebasVisilab/limon/wiki/Optical-flow#examples-explanation)
+1. [Demo videos](https://github.com/PruebasVisilab/limon/wiki/Optical-flow#demo-videos) 
+   1. [LK optical flow](https://github.com/PruebasVisilab/limon/wiki/Optical-flow#lk-optical-flow)  
+   1. [LK optical flow (optimized)](https://github.com/PruebasVisilab/limon/wiki/Optical-flow#lk-optical-flow-optimized) 
   
 # Introduction  
   
