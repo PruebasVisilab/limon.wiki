@@ -138,7 +138,41 @@ UART: num_codes: 2
 UART: Data: EoT Data: http://eyesofthings.eu/   
 UART: ----------------  
   
-# Test 8  
+# Test 8 
+  
+The main purpose of this test is to check if the Quirc library port can work with very small sizes. The test image size is 25 x 25 px.  
+  
+Files required:  
+- File: /mnt/sdcard/QuircTest/TestTooSmall.png  
+  
+The output is:  
+  
+UART: Test 8   
+UART: num_codes: 1     
+UART: Data: Invalid version   
+UART: ----------------  
+  
+Like that test 5, Quirc library detects a QR Code, but the library cannot decode it. In this case, the error is different.   
+  
+# Benchmark  
+  
+The following table shows the times in the execution of example program. For each test, there are 3 times: Time in loadCode (reads the image and creates the necessary structures), time in readQR (detects and reads the information) and total time.  
+  
+From these times, we can draw the following conclusions.
+1. As expected, method loadCode uses most of the time.  
+1. The higher image size, the higher time.  
+1. The higher number of QR codes, the higher time to decode QR code.  
+  
+
+
+
+
+
+
+
+  
+
+ 
   
 
 
