@@ -54,9 +54,17 @@ Optical flow is the pattern of apparent motion of image objects between two cons
   <img src="https://github.com/PruebasVisilab/limon/blob/master/img/opticalFlow.png" alt="opticalFlow" />
 </p>
    
-[Read more]()
+[![lk_op_flow_optimized](https://github.com/PruebasVisilab/limon/blob/master/img/lk_optical_flow_optimized.png)](https://www.flickr.com/photos/132007111@N03/25812548386/in/album-72157663571622754/)  
 
+[Read more](https://github.com/PruebasVisilab/limon/wiki/Optical-flow)
   
+# What is libccv?  
+  
+libccv is a minimalist open-source computer vision library for embedded devices developed by Liu Liu. It is meant to be easy to deploy and has a simple and well-organized code structure.  
+  
+Detailed information of all the functionalities of the library can be found [here](http://libccv.org/).  
+  
+[Read more]()
 
   
 
