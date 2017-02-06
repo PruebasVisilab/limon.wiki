@@ -1,7 +1,7 @@
-1. [Introduction]()  
-1. [Limitations]()  
-1. [Dependences]() 
-1. [Licensing]()  
+1. [Introduction](https://github.com/PruebasVisilab/limon/wiki/libccv#introduction)  
+1. [Limitations](https://github.com/PruebasVisilab/limon/wiki/libccv#limitations)  
+1. [Dependences](https://github.com/PruebasVisilab/limon/wiki/libccv#dependences) 
+1. [Licensing](https://github.com/PruebasVisilab/limon/wiki/libccv#licensing)  
   
 # Introduction  
   
@@ -40,7 +40,7 @@ There are some known limitations of the port (which work in the original libccv)
   
 Libccv source code is distributed under BSD 3-clause License.  
 
-Files in directories ./samples are licensed under the Creative Commons Attribution 4.0 International License. To view a copy of this license, visit (http://creativecommons.org/licenses/by/4.0/).  
+Files in directories ./samples are licensed under the Creative Commons Attribution 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.  
 
 Copyright (c) 2010, Liu Liu  
 All rights reserved.  
