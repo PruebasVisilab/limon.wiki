@@ -8,6 +8,7 @@
 libccv is a minimalist open-source computer vision library for embedded devices developed by Liu Liu. It is meant to be easy to deploy and has a simple and well-organized code structure.  
   
 Its main characteristics are:  
+  
 1. It is portable and embeddable.  
 1. It has a clean interface with cached image pre-processing.  
 1. It includes several modern computer vision algorithms, for example:  
@@ -25,6 +26,7 @@ http://libccv.org/
 The library is not currently optimized for Myriad 2, using only the LeonOS processor.  
   
 There are some known limitations of the port (which work in the original libccv):  
+  
 1. JPEG is not supported  
 1. Reading/writing sqlite3 files is not supported. This feature could be used in read/write methods of:  
    - ccv_scd  
