@@ -72,7 +72,13 @@ This application runs several examples using the libccv library. Some of them co
   
 [Read more](https://github.com/PruebasVisilab/limon/wiki/libccv-Examples)  
   
-
+# What is Quirc?  
+  
+QR codes are a type of high-density matrix barcodes. Quirc is a library for extracting and decoding them from images. It is fast enough to be used with realtime video: extracting and decoding from VGA frame takes about 50 ms on a modern x86 core.  
+  
+[![quirc](https://github.com/PruebasVisilab/limon/blob/master/img/quirc.png)](https://www.flickr.com/photos/132007111@N03/25187556153/in/album-72157663571622754/)  
+  
+[Read more]()  
   
 
 
