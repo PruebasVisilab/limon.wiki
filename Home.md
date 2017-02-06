@@ -1,4 +1,7 @@
-![LogoEoT](https://github.com/PruebasVisilab/limon/blob/master/img/eotlogo.png)  
+  
+<p align="center">
+  <img src="https://github.com/PruebasVisilab/limon/blob/master/img/eotlogo.png" alt="LogoEoT" />
+</p>  
   
 1. What is OpenCV? 
   
@@ -41,7 +44,18 @@ The contents of the testFiles folder (OpenCVTests) must be copied to the SD card
   
 [![ScreenShot](https://github.com/PruebasVisilab/limon/blob/master/img/canny.png)](https://www.flickr.com/photos/132007111@N03/25154115683/in/album-72157663571622754/)  
   
-[Read more](https://github.com/PruebasVisilab/limon/wiki/OpenCV)  
+[Read more](https://github.com/PruebasVisilab/limon/wiki/OpenCV-Examples)  
+  
+# OpticalFlowLK_OpenCV  
+  
+Optical flow is the pattern of apparent motion of image objects between two consecutive frames caused by the movement of object or camera. It is 2D vector field where each vector is a displacement vector showing the movement of points from the first frame to the second. The objective in this task is to obtain the functionality of Lucas-Kanade point tracking. 
+ 
+<p align="center">
+  <img src="https://github.com/PruebasVisilab/limon/blob/master/img/opticalFlow.png" alt="opticalFlow" />
+</p>
+   
+[Read more]()
+
   
 
   
