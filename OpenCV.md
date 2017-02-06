@@ -4,9 +4,9 @@
   
    1. [Pythoanywhere configuration](https://github.com/PruebasVisilab/limon/wiki/OpenCV#pythonanywhere-configuration)  
    1. [Creating your own server](https://github.com/PruebasVisilab/limon/wiki/OpenCV#creating-your-own-server) 
-1. [Limitations]()  
-1. [Dependences]()  
-1. [Licensing]()  
+1. [Limitations](https://github.com/PruebasVisilab/limon/wiki/OpenCV#limitations)  
+1. [Dependences](https://github.com/PruebasVisilab/limon/wiki/OpenCV#dependences)  
+1. [Licensing](https://github.com/PruebasVisilab/limon/wiki/OpenCV#licensing)  
   
 # Introduction  
   
