@@ -85,6 +85,27 @@ The contents of the testFiles folder (OpenCVTests) must be copied to the SD card
       - /mnt/sdcard/OpenCVTests/data/suit.png  
    1. Output:  
       - /mnt/sdcard/OpenCVTests/results/LKDemo.png  
+1. DOG  
+   1. Files required:  
+      - /mnt/sdcard/OpenCVTests/data/DunLoghaire_320x240.png  
+   1. Output:  
+      - /mnt/sdcard/OpenCVTests/results/DOG.png  
+1. Dilation  
+   1. Files required:  
+      - /mnt/sdcard/OpenCVTests/data/lena_512x512_luma.png  
+   1. Output:  
+      - /mnt/sdcard/OpenCVTests/results/dilate2.png  
+1. Harris Corners  
+   1. Files required:  
+      - /mnt/sdcard/OpenCVTests/data/lena_512x512_luma.png  
+   1. Output:  
+      - /mnt/sdcard/OpenCVTests/results/cornerharris.png  
+1. Median Filter  
+   1. Files required:  
+      - /mnt/sdcard/OpenCVTests/data/ref_chroma_median_out_512x512_P444_8bpp.png  
+   1. Output:  
+      - /mnt/sdcard/OpenCVTests/results/medianfilter.png  
+  
 
 
 
