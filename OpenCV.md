@@ -3,8 +3,10 @@
 1. [OpenCV in the cloud](https://github.com/PruebasVisilab/limon/wiki/OpenCV#opencv-in-the-cloud)  
   
    1. [Pythoanywhere configuration](https://github.com/PruebasVisilab/limon/wiki/OpenCV#pythonanywhere-configuration)  
-   1. [Creating your own server](https://github.com/PruebasVisilab/limon/wiki/OpenCV#creating-your-own-server)  
-  
+   1. [Creating your own server](https://github.com/PruebasVisilab/limon/wiki/OpenCV#creating-your-own-server) 
+1. [Limitations]()  
+1. [Dependences]()  
+1. [Licensing]()  
   
 # Introduction  
   
@@ -96,7 +98,46 @@ curl -v -X POST "http://eottest.pythonanywhere.com/opencvdemo/default/process_im
   
 ## Creating your own server  
   
-It is also possible to create your own server using, for example, Python, Django and any OpenCV version, application or library (an example can be seen [here](http://www.pyimagesearch.com/2015/05/11/creating-a-face-detection-api-with-python-and-opencv-in-just-5-minutes/)).
+It is also possible to create your own server using, for example, Python, Django and any OpenCV version, application or library (an example can be seen [here](http://www.pyimagesearch.com/2015/05/11/creating-a-face-detection-api-with-python-and-opencv-in-just-5-minutes/)).  
+  
+# Limitations  
+  
+The library is not currently optimized for Myriad 2, using only the LeonOS processor.  
+  
+There are some known limitations of the port which work in the original OpenCV:  
+  
+1. The Highgui-User Interface functionality is not supported in the embedded device.  
+1. JPEG and other image formats are not supported. On the contrary, PNG is fully supported through the use of zlib/libpng.  
+1. Video is not supported due to dependencies with libraries optimised for PCs.  
+1. Some parts of the library have been modified to store data in general
+memory and not in the stack. However, in order to use cascade detectors
+and other code that requires a significant amount of stack memory to allocate pointers the RTEMS minimum task stack size must be increased using:
+```
+==#define CONFIGURE_MINIMUM_TASK_STACK_SIZE 16384==  
+```  
+  
+# Dependences 
+   
+1. zlib  
+1. libpng 1.4 (included inside the EoT OpenCV library)  
+1. SDCardIO  
+  
+# Licensing  
+  
+OpenCV is released under a BSD license and hence it is free for both academic and commercial use. By downloading, copying, installing or using the software you agree to this license. If you do not agree to this license, do not download, install, copy or use the software.  
+  
+License Agreement For Open Source Computer Vision Library  
+  
+Copyright (C) 2000-2008, Intel Corporation, all rights reserved. Copyright (C) 2008-2011, Willow Garage Inc., all rights reserved. Third party copyrights are property of their respective owners.  
+  
+
+  
+  
+
+
+
+
+
 
 
 
