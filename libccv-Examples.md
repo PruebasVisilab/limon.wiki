@@ -76,5 +76,59 @@ The contents of the testFiles folder (data and samples) must be copied to the SD
    1. Output:   
       - Text: Number of faces detected. For each detection, classification confidence and x, y, width and height of the rectangle.  
   
+# Expected output  
+  
+UART: Thread 1 created  
+UART: Starting run  
+UART: Example 1, canny and write png  
+UART: Value of image: rows - 500, cols - 500, type - 1074794497    
+UART: Example 2, pedestrian cascade detector (several days)  
+UART: Loading files   
+UART: Detecting pedestrians   
+UART: Results:   
+UART: 20 36 50 152 0.074491  
+UART: total : 1 detected  
+UART: Example 3, matrix addition  
+UART: Example 4, sobel  
+UART: Example 5, otsu threshold  
+UART: Example 6, image contrast  
+UART: Example 7, perspective transform  
+UART: Example 8, HOG  
+UART: Example 9, SIFT  
+UART: Pictures read   
+UART: Keypoints calculated obj 1179   
+UART: Keypoints calculated img 1179   
+UART: 73.833488 2.090770 => 73.833488 2.090770  
+UART: 30.298519 2.555899 => 30.298519 2.555899  
+UART: 10.025833 2.887055 => 10.025833 2.887055  
+…………  
+…………  
+…………  
+UART: 105.916695 222.729172 => 105.916695 222.729172  
+UART: 105.916695 222.729172 => 105.916695 222.729172  
+UART: 117.846596 238.603943 => 117.846596 238.603943  
+UART: 75.254646 144.538391 => 75.254646 144.538391  
+UART: 338x289 on 338x289  
+UART: 1179 keypoints out of 1179 are matched  
+UART: elpased time : 0  
+UART: Example 10, CBLAS mat multiplication  
+UART: Example 11, Convolutional network  
+UART: Example 12, convolutional network of 5x5 on 27x27 with non-uniform weigh  
+UART: ts  
+UART: Example 13, convolutional network of 5x5x4 on 27x27x8 partitioned by 2  
+UART: Example 14, Text detect  
+UART: 64 179 104 13  
+UART: 182 178 67 13  
+UART: 89 197 136 18  
+UART: 183 197 34 13  
+UART: total : 4 detected   
+UART: Example 15, Detect faces  
+UART: 144 59 53 53 2.364821  
+UART: total : 1 detected   
+UART: Tests ended  
+  
 
   
+  
+
+
