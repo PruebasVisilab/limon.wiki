@@ -17,15 +17,6 @@
   
 1. Quirc Example 
   
-1. cblas  
-  
-1. Crypto  
-  
-1. libpng  
-  
-1. SDCardIO  
-  
-1. zlib  
   
    
 # What is OpenCV?  
@@ -84,15 +75,5 @@ This application runs several examples using the Quirc library. For each test, t
   
 [![quirc](https://github.com/PruebasVisilab/limon/blob/master/img/quirc.png)](https://www.flickr.com/photos/132007111@N03/25187556153/in/album-72157663571622754/) 
   
-[Read more]()  
+[Read more](https://github.com/PruebasVisilab/limon/wiki/Quirc-Examples)  
   
-
-
-
-  
-
-
-  
-
-  
- 
