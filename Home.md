@@ -4,20 +4,14 @@
 </p>  
   
 1. What is OpenCV? 
+   1. OpenCV Examples   
+   1. OpticalFlowLK  
+ 
+1. What is libccv?   
+   1. libccv Examples  
   
-1. OpenCV Examples 
-  
-1. OpticalFlowLK
-  
-1. What is libccv? 
-  
-1. libccv Examples  
-  
-1. What is Quirc? 
-  
-1. Quirc Example 
-  
-  
+1. What is Quirc?   
+   1. Quirc Example 
    
 # What is OpenCV?  
   
