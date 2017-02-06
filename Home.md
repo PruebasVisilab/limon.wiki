@@ -7,7 +7,7 @@
   
 1. OpenCV Examples 
   
-1. OpticalFlowLK_OpenCV  
+1. OpticalFlowLK
   
 1. What is libccv? 
   
@@ -46,7 +46,7 @@ The contents of the testFiles folder (OpenCVTests) must be copied to the SD card
   
 [Read more](https://github.com/PruebasVisilab/limon/wiki/OpenCV-Examples)  
   
-# OpticalFlowLK_OpenCV  
+# OpticalFlowLK  
   
 Optical flow is the pattern of apparent motion of image objects between two consecutive frames caused by the movement of object or camera. It is 2D vector field where each vector is a displacement vector showing the movement of points from the first frame to the second. The objective in this task is to obtain the functionality of Lucas-Kanade point tracking. 
  
