@@ -106,6 +106,44 @@ The contents of the testFiles folder (OpenCVTests) must be copied to the SD card
    1. Output:  
       - /mnt/sdcard/OpenCVTests/results/medianfilter.png  
   
+# Expected output  
+  
+UART: Thread 1 created  
+UART: Starting run  
+UART: SD card mounted? 1  
+UART: + Test 1 passed. OK  
+UART: + Test 2 passed. OK  
+UART: + Test 3 passed. OK  
+UART: + Test 4 passed. OK  
+UART: + Test 5 passed. OK  
+UART: + Test 6 passed. OK  
+UART: + Test 7 passed. OK  
+UART: + Test 8 passed. OK  
+UART: + Test 9 passed. OK  
+UART: + Test 10 passed. OK  
+UART: + Test 11 passed. OK  
+UART: + Test 12 passed. OK  
+UART: + Test 13 passed. OK  
+UART: + Test 14 passed. OK  
+UART: TEST 15 Usec CPU time: 181010  
+UART: TEST 16 Usec CPU time: 574738   
+UART: TEST 17 Usec CPU time: 1079811   
+UART: TEST 18 Usec CPU time: 598534   
+UART: Unmounting SD card...  
+UART: Tests ended  
+  
+# Benchmarks  
+  
+The following examples of the MvCV library of the MDK have been implemented using OpenCV:  
+  
+1. SimpleCrossCompilableCVPipe  
+1. SippTutC0  
+1. testHWHarrisCorners  
+1. testHwMedian  
+  
+The computational time in seconds used for the OpenCV version VS the MvCv version can be shown in the following graph:  
+  ![benchmark](https://github.com/PruebasVisilab/limon/blob/master/img/benchmarks_MDKvsOpenCV.png)
+
 
 
 
