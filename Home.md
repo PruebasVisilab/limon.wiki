@@ -64,7 +64,16 @@ libccv is a minimalist open-source computer vision library for embedded devices 
   
 Detailed information of all the functionalities of the library can be found [here](http://libccv.org/).  
   
-[Read more]()
+[Read more](https://github.com/PruebasVisilab/limon/wiki/libccv)  
+  
+# libccv Examples  
+  
+This application runs several examples using the libccv library. Some of them compare the obtained results vs expected result, giving an assertion if the values are different. In others, the user needs to check the results saved in the SD card.  
+  
+[Read more]()  
+  
+
+
 
   
 
