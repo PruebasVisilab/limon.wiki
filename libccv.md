@@ -1,6 +1,6 @@
 1. [Introduction](https://github.com/PruebasVisilab/limon/wiki/libccv#introduction)  
 1. [Limitations](https://github.com/PruebasVisilab/limon/wiki/libccv#limitations)  
-1. [Dependences](https://github.com/PruebasVisilab/limon/wiki/libccv#dependences) 
+1. [Dependencies](https://github.com/PruebasVisilab/limon/wiki/libccv#dependencies) 
 1. [Licensing](https://github.com/PruebasVisilab/limon/wiki/libccv#licensing)  
   
 # Introduction  
@@ -32,7 +32,7 @@ There are some known limitations of the port (which work in the original libccv)
    - ccv_scd  
    - ccv_convnet  
   
-# Dependences  
+# Dependencies  
   
 1. zlib  
 1. cblas  
