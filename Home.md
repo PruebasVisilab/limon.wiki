@@ -1,8 +1,3 @@
-
-<p align="center">
-  <img src="https://github.com/PruebasVisilab/limon/blob/master/img/eotlogo.png" alt="LogoEoT" />
-</p>  
-
 1. [What is OpenCV](https://github.com/PruebasVisilab/limon/wiki#what-is-opencv) 
    1. [OpenCV Examples](https://github.com/PruebasVisilab/limon/wiki#opencv-examples)   
    1. [OpticalFlowLK](https://github.com/PruebasVisilab/limon/wiki#opticalflowlk)  
