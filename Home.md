@@ -19,32 +19,24 @@ OpenCV is a computer vision library designed for computational efficiency and wi
 
 ## OpenCV Examples  
 
-This application runs several examples using the OpenCV library. In most cases, the user needs to check the results saved in the SD card. Assertions check some common execution errors.
-
-The contents of the testFiles folder (OpenCVTests) must be copied to the SD card (/mnt/sdcard/) resulting in mnt/sdcard/OpenCVTests. Demo video:  
-
+This application runs several examples using the OpenCV library.  
+ 
 [![ScreenShot](https://github.com/PruebasVisilab/limon/blob/master/img/canny.png)](https://www.flickr.com/photos/132007111@N03/25154115683/in/album-72157663571622754/)  
 
 [Read more](https://github.com/PruebasVisilab/limon/wiki/OpenCV-Examples)  
 
 ## OpticalFlowLK  
 
-Optical flow is the pattern of apparent motion of image objects between two consecutive frames caused by the movement of object or camera. It is 2D vector field where each vector is a displacement vector showing the movement of points from the first frame to the second. The objective in this task is to obtain the functionality of Lucas-Kanade point tracking.
-
-<p align="center">
-  <img src="https://github.com/PruebasVisilab/limon/blob/master/img/opticalFlow.png" alt="opticalFlow" />
-</p>
-
+Optical flow is the pattern of apparent motion on objects in a visual scene caused by the relative motion between an observer and a scene. The objective in this example is the application of Lucas-Kanade's method in the optical flow pattern.  
+  
 [![lk_op_flow_optimized](https://github.com/PruebasVisilab/limon/blob/master/img/lk_optical_flow_optimized.png)](https://www.flickr.com/photos/132007111@N03/25812548386/in/album-72157663571622754/)  
 
 [Read more](https://github.com/PruebasVisilab/limon/wiki/Optical-flow)
 
 # libccv  
 
-libccv is a minimalist open-source computer vision library for embedded devices developed by Liu Liu. It is meant to be easy to deploy and has a simple and well-organized code structure.  
-
-Detailed information of all the functionalities of the library can be found [here](http://libccv.org/).  
-
+libccv is a minimalist open-source computer vision library for embedded devices. It has been ported to the EoT board with some limitations.  
+  
 [Read more](https://github.com/PruebasVisilab/limon/wiki/libccv)  
 
 ## libccv Examples  
