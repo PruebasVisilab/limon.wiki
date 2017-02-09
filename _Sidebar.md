@@ -8,7 +8,7 @@
 **[[OpenCV]]**
   
 * [[OpenCV Examples]]
-* [[OpticalFlowLK]]
+* [[Optical flow]]
 
 **[[libccv]]**
 
