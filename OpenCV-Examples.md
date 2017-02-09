@@ -4,14 +4,11 @@
 1. [List of examples](https://github.com/PruebasVisilab/limon/wiki/OpenCV-Examples#list-of-examples)  
 1. [Expected output](https://github.com/PruebasVisilab/limon/wiki/OpenCV-Examples#expected-output) 
 1. [Benchmarks](https://github.com/PruebasVisilab/limon/wiki/OpenCV-Examples#benchmarks)   
-1. [Optical flow example]()  
-   - [Introduction](https://github.com/PruebasVisilab/limon/wiki/Optical-flow#introduction)  
-   - [OpenCV iterative version](https://github.com/PruebasVisilab/limon/wiki/Optical-flow#opencv-iterative-version)  
-   - [Example's explanation](https://github.com/PruebasVisilab/limon/wiki/Optical-flow#examples-explanation)
-   - [Demo videos](https://github.com/PruebasVisilab/limon/wiki/Optical-flow#demo-videos) 
-      * [LK optical flow](https://github.com/PruebasVisilab/limon/wiki/Optical-flow#lk-optical-flow)  
-      * [LK optical flow (optimized)](https://github.com/PruebasVisilab/limon/wiki/Optical-flow#lk-optical-flow-optimized)
-
+1. [Optical flow example](https://github.com/PruebasVisilab/limon/wiki/OpenCV-Examples#optical-flow-example)  
+   - [Introduction](https://github.com/PruebasVisilab/limon/wiki/OpenCV-Examples#introduction-1)  
+   - [OpenCV iterative version](https://github.com/PruebasVisilab/limon/wiki/OpenCV-Examples#opencv-iterative-version)
+   - [Example's explanation](https://github.com/PruebasVisilab/limon/wiki/OpenCV-Examples#examples-explanation)
+   - [Demo videos](https://github.com/PruebasVisilab/limon/wiki/OpenCV-Examples#demo-videos)  
   
 # Introduction
   
@@ -180,11 +177,7 @@ This example takes around 2 seconds to calculate the initial points, and 0.35 se
   
 ## Demo videos  
   
-### LK optical flow  
-  
 [See a demo video of LK optical flow here](https://www.flickr.com/photos/132007111@N03/25531774040/in/album-72157663571622754/)
-  
-### LK optical flow (optimized)  
   
 [See a demo video of LK optical flow (optimized) here](https://www.flickr.com/photos/132007111@N03/25812548386/in/album-72157663571622754/)
 
