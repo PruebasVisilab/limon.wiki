@@ -1,4 +1,4 @@
-1. [Introduction]()  
+1. [Overview]()  
 1. [OpenCV](https://github.com/PruebasVisilab/limon/wiki#opencv) 
    1. [OpenCV Examples](https://github.com/PruebasVisilab/limon/wiki#opencv-examples)   
    1. [OpticalFlowLK](https://github.com/PruebasVisilab/limon/wiki#opticalflowlk)  
@@ -11,7 +11,7 @@
   
 # Overview  
   
-Welcome to the wiki of "Eyes of Things", an international project focused on building the best embedded computer vision platform ever. EoT is an Innovation Action funded under the European Union’s H2020 Framework Programme that is going to unfold for three years starting in January 2015.  
+Welcome to the wiki of "Eyes of Things", an international project focused on building the best embedded computer vision platform ever. EoT is an Innovation Action funded under the European Union’s H2020 Framework Programme that is going to unfold for three years starting in January 2015.
   
 It is shown in this wiki our main different projects with their implementations, in order to explain how they work. You can check their synopsis on this page. For more information, please choose any of them in the sidebar on the right.  
   
