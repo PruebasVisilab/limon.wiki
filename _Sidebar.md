@@ -7,8 +7,7 @@
   
 **[[libccv]]**
 
-* [[OpenCV Examples]]  
-* [[Optical flow]]  
+* [[libccv Examples]]  
   
 **[[libccv]]**
   
