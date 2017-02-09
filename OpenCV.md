@@ -3,7 +3,7 @@
    1. [Pythoanywhere configuration](https://github.com/PruebasVisilab/limon/wiki/OpenCV#pythonanywhere-configuration)  
    1. [Creating your own server](https://github.com/PruebasVisilab/limon/wiki/OpenCV#creating-your-own-server) 
 1. [Limitations](https://github.com/PruebasVisilab/limon/wiki/OpenCV#limitations)  
-1. [Dependences](https://github.com/PruebasVisilab/limon/wiki/OpenCV#dependences)  
+1. [Dependencies](https://github.com/PruebasVisilab/limon/wiki/OpenCV#dependencies)  
 1. [Licensing](https://github.com/PruebasVisilab/limon/wiki/OpenCV#licensing)  
   
 # Introduction  
@@ -114,7 +114,7 @@ and other code that requires a significant amount of stack memory to allocate po
 ==#define CONFIGURE_MINIMUM_TASK_STACK_SIZE 16384==  
 ```  
   
-# Dependences 
+# Dependencies 
    
 1. zlib  
 1. libpng 1.4 (included inside the EoT OpenCV library)  
