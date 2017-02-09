@@ -28,7 +28,7 @@ OpenCV is a widely-used computer vision library with thousands of functions. Ope
   
 This application runs several examples using the OpenCV library. 
   
-[![ScreenShot](https://github.com/PruebasVisilab/limon/blob/master/img/canny.png)]  (https://www.flickr.com/photos/132007111@N03/25154115683/in/album-72157663571622754/)  
+[See a demo video here](https://www.flickr.com/photos/132007111@N03/25812548386/in/album-72157663571622754/)  
   
 [Read more](https://github.com/PruebasVisilab/limon/wiki/OpenCV-Examples)  
   
@@ -54,6 +54,6 @@ Quirc is a library for extracting and decoding QR codes from images. It is fast 
 
 This application runs several examples using the Quirc library. 
 
-[![quirc](https://github.com/PruebasVisilab/limon/blob/master/img/quirc.png)](https://www.flickr.com/photos/132007111@N03/25187556153/in/album-72157663571622754/)
+[See a demo video here](https://www.flickr.com/photos/132007111@N03/25187556153/in/album-72157663571622754/)
 
 [Read more](https://github.com/PruebasVisilab/limon/wiki/Quirc-Examples)  
