@@ -9,5 +9,7 @@
 
 * [[libccv Examples]]  
   
-**[[libccv]]**
+**[[Quirc]]**  
+  
+* [[Quirc Examples]]
   
