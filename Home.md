@@ -17,7 +17,7 @@ Welcome to the wiki of "Eyes of Things", an international project focused on bui
   
 In this wiki are shown our main different projects with their implementations, in order to explain how they work. You can check their synopsis on this page. For more information, please choose any of them in the sidebar on the right.  
   
-The best way to contribute changes (e.g. a new feature, bug fixes, a great idea, etc.) to the project is through forks and pull request. All contributions are welcome and appreciated. Thanks for contributing! 
+The best way to contribute changes (e.g. a new feature, bug fixes, a great idea, etc.) to the project is through forks and pull request. All contributions are welcome and greatly appreciated. Contribute anything, we are open to ideas!
   
 # OpenCV  
   
