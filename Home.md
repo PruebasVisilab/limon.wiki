@@ -22,9 +22,7 @@ The best way to contribute changes (e.g. a new feature, bug fixes, a great idea,
 # OpenCV  
   
 OpenCV is a widely-used computer vision library with thousands of functions. OpenCV 1.0 has been ported to the EoT board. Additionally, functionality has been adder so that later OpenCV versions can be executed in an external server.  
-  
-OpenCV is a computer vision library designed for computational efficiency and with a strong focus on real-time applications. Although OpenCV 1.0 has been ported to the EoT board, it is also important to have the possibility of running newer releases. To achieve this goal, an external server running an API to use OpenCV 2.4.3 is used. With this approach, it is actually possible to run any OpenCV version.  
-  
+    
 [Read more](https://github.com/PruebasVisilab/limon/wiki/OpenCV)  
   
 ## OpenCV Examples  
