@@ -182,11 +182,11 @@ This example takes around 2 seconds to calculate the initial points, and 0.35 se
   
 ### LK optical flow  
   
-[See a demos video here](https://www.flickr.com/photos/132007111@N03/25531774040/in/album-72157663571622754/)
+[See a demo video of LK optical flow here](https://www.flickr.com/photos/132007111@N03/25531774040/in/album-72157663571622754/)
   
 ### LK optical flow (optimized)  
   
-[See a demo video here](https://www.flickr.com/photos/132007111@N03/25812548386/in/album-72157663571622754/)
+[See a demo video of LK optical flow (optimized) here](https://www.flickr.com/photos/132007111@N03/25812548386/in/album-72157663571622754/)
 
   
 
