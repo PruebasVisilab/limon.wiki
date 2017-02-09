@@ -20,7 +20,7 @@ The content of the testFiles folder must be copied to the SD card (/mnt/sdcard/)
  
 To obtain information about the used QR Codes, some QR Codes have been uploaded to [here](https://zxing.org/w/).  
   
-[![quirc](https://github.com/PruebasVisilab/limon/blob/master/img/quirc.png)](https://www.flickr.com/photos/132007111@N03/25187556153/in/album-72157663571622754/) 
+[See a demo video here](https://www.flickr.com/photos/132007111@N03/25187556153/in/album-72157663571622754/) 
   
 # Examples and expected output  
   
