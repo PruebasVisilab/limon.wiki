@@ -9,6 +9,14 @@
 1. [Quirc](https://github.com/PruebasVisilab/limon/wiki#quirc)   
    1. [Quirc Example](https://github.com/PruebasVisilab/limon/wiki#quirc-examples)  
   
+# Overview  
+  
+Welcome to the wiki of "Eyes of Things", an international project focused on building the best embedded computer vision platform ever. EoT is an Innovation Action funded under the European Union’s H2020 Framework Programme that is going to unfold for three years starting in January 2015.  
+  
+It is shown in this wiki our main different projects with their implementations, in order to explain how they work. You can check their synopsis on this page. For more information, please choose any of them in the sidebar on the right.  
+  
+The best way to contribute changes (e.g. a new feature, bug fixes, a great idea, etc.) to the project is through forks and pull request. All contributions are welcome and appreciated. Thanks for contributing! 
+  
 # OpenCV  
   
 OpenCV is a widely-used computer vision library with thousands of functions. OpenCV 1.0 has been ported to the EoT board. Additionally, functionality has been adder so that later OpenCV versions can be executed in an external server.  
