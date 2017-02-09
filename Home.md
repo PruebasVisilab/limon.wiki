@@ -3,8 +3,7 @@
 1. [Overview](https://github.com/PruebasVisilab/limon/wiki#overview)  
 1. [OpenCV](https://github.com/PruebasVisilab/limon/wiki#opencv) 
    1. [OpenCV Examples](https://github.com/PruebasVisilab/limon/wiki#opencv-examples)   
-   1. [OpticalFlowLK](https://github.com/PruebasVisilab/limon/wiki#opticalflowlk)  
-
+  
 1. [libccv](https://github.com/PruebasVisilab/limon/wiki#libccv)   
    1. [libccv Examples](https://github.com/PruebasVisilab/limon/wiki#libccv-examples)  
 
@@ -27,20 +26,12 @@ OpenCV is a widely-used computer vision library with thousands of functions. Ope
   
 ## OpenCV Examples  
   
-This application runs several examples using the OpenCV library.  
+This application runs several examples using the OpenCV library. 
   
 [![ScreenShot](https://github.com/PruebasVisilab/limon/blob/master/img/canny.png)]  (https://www.flickr.com/photos/132007111@N03/25154115683/in/album-72157663571622754/)  
   
 [Read more](https://github.com/PruebasVisilab/limon/wiki/OpenCV-Examples)  
   
-## OpticalFlowLK  
-  
-Optical flow is the pattern of apparent motion on objects in a visual scene caused by the relative motion between an observer and a scene. The objective in this example is the application of Lucas-Kanade's method in the optical flow pattern.  
-  
-[![lk_op_flow_optimized](https://github.com/PruebasVisilab/limon/blob/master/img/lk_optical_flow_optimized.png)]  (https://www.flickr.com/photos/132007111@N03/25812548386/in/album-72157663571622754/)  
-  
-[Read more](https://github.com/PruebasVisilab/limon/wiki/Optical-flow)  
-
 # libccv  
   
 libccv is a minimalist open-source computer vision library for embedded devices. It has been ported to the EoT board with some limitations.  
