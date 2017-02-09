@@ -4,7 +4,6 @@
 1. [Benchmarks](https://github.com/PruebasVisilab/limon/wiki/OpenCV-Examples#benchmarks)   
   
 # Introduction
-The tests for OpenCV 1.0 can be found in the repository "Platform Software/myriad/apps/OpenCV_examples" folder.  
   
 This application runs several examples using the OpenCV library. In most cases, the user needs to check the results saved in the SD card. Assertions check some common execution errors.   
   
