@@ -1,14 +1,14 @@
-1. [What is OpenCV](https://github.com/PruebasVisilab/limon/wiki#what-is-opencv) 
+1. [OpenCV](https://github.com/PruebasVisilab/limon/wiki#opencv) 
    1. [OpenCV Examples](https://github.com/PruebasVisilab/limon/wiki#opencv-examples)   
    1. [OpticalFlowLK](https://github.com/PruebasVisilab/limon/wiki#opticalflowlk)  
 
-1. [What is libccv?](https://github.com/PruebasVisilab/limon/wiki#what-is-libccv)   
+1. [libccv](https://github.com/PruebasVisilab/limon/wiki#libccv)   
    1. [libccv Examples](https://github.com/PruebasVisilab/limon/wiki#libccv-examples)  
 
-1. [What is Quirc?](https://github.com/PruebasVisilab/limon/wiki#what-is-quirc)   
+1. [Quirc](https://github.com/PruebasVisilab/limon/wiki#quirc)   
    1. [Quirc Example](https://github.com/PruebasVisilab/limon/wiki#quirc-examples)
 
-# What is OpenCV?  
+# OpenCV  
 
 OpenCV is a computer vision library designed for computational efficiency and with a strong focus on real-time applications. Although OpenCV 1.0 has been ported to the EoT board, it is also important to have the possibility of running newer releases. To achieve this goal, an external server running an API to use OpenCV 2.4.3 is used. With this approach, it is actually possible to run any OpenCV version.  
 
@@ -38,7 +38,7 @@ Optical flow is the pattern of apparent motion of image objects between two cons
 
 [Read more](https://github.com/PruebasVisilab/limon/wiki/Optical-flow)
 
-# What is libccv?  
+# libccv  
 
 libccv is a minimalist open-source computer vision library for embedded devices developed by Liu Liu. It is meant to be easy to deploy and has a simple and well-organized code structure.  
 
@@ -52,7 +52,7 @@ This application runs several examples using the libccv library. Some of them co
 
 [Read more](https://github.com/PruebasVisilab/limon/wiki/libccv-Examples)  
 
-# What is Quirc?  
+# Quirc  
 
 QR codes are a type of high-density matrix barcodes. Quirc is a library for extracting and decoding them from images. It is fast enough to be used with realtime video: extracting and decoding from VGA frame takes about 50 ms on a modern x86 core.   
 
