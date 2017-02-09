@@ -1,6 +1,6 @@
 1. [Introduction](https://github.com/PruebasVisilab/limon/wiki/Quirc#introduction)  
 1. [Limitations](https://github.com/PruebasVisilab/limon/wiki/Quirc#limitations)  
-1. [Dependences](https://github.com/PruebasVisilab/limon/wiki/Quirc#dependences)  
+1. [Dependencies](https://github.com/PruebasVisilab/limon/wiki/Quirc#dependencies)  
 1. [Licensing](https://github.com/PruebasVisilab/limon/wiki/Quirc#licensing)  
   
 # Introduction  
@@ -25,7 +25,7 @@ There are some known limitations:
 - If QR Code is too small, as in Test 8, the QR Code is detected, but it cannot be decoded.  
 - If test image is greater than 225 x 225 px, as in Test 2, Test 3, Test 4 and Test 7, the execution in Myriad produced an error. Similarly to OpenCV, in order to solve this problem the variable CONFIGURE_MINIMUM_TASK_STACK_SIZE (rtems_config.h) must be set to a larger value. The used value for all tests has been 22000.  
   
-# Dependences
+# Dependencies
   
 No external dependences.  
   
