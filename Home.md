@@ -12,12 +12,14 @@
   
 # Overview  
   
-Welcome to the wiki of "Eyes of Things", an international project focused on building the best embedded computer vision platform ever. EoT is an Innovation Action funded under the European Union’s H2020 Framework Programme that is going to unfold for three years starting in January 2015.  
+Welcome to the software wiki of "Eyes of Things", an international project focused on building an open embedded computer vision platform. See more information about EoT in the [website](http://eyesofthings.eu/?page_id=228).  
   
-In this wiki are shown our main different projects with their implementations, in order to explain how they work. You can check their synopsis on this page. For more information, please choose any of them in the sidebar on the right.  
+After more than a year of development we are gradually migrating to this public repository. Expect more software in the upcoming weeks. We are doing likewise with the hardware boards.  
   
-The best way to contribute changes (e.g. a new feature, bug fixes, a great idea, etc.) to the project is through forks and pull request. All contributions are welcome and greatly appreciated. Contribute anything, we are open to ideas!
+The repository is essentially organized according to platform. 'Myriad' is the platform used by EoT. There are also folders for Android and desktop platforms.  
   
+We encourage you to contribute (e.g. new features, bug fixes, a great idea, etc.) to the project. All contributions are welcome and greatly appreciated!  
+    
 # OpenCV  
   
 OpenCV is a widely-used computer vision library with thousands of functions. OpenCV 1.0 has been ported to the EoT board. Additionally, functionality has been added so that later OpenCV versions can be executed in an external server.  
