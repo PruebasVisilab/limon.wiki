@@ -21,7 +21,7 @@ The best way to contribute changes (e.g. a new feature, bug fixes, a great idea,
   
 # OpenCV  
   
-OpenCV is a widely-used computer vision library with thousands of functions. OpenCV 1.0 has been ported to the EoT board. Additionally, functionality has been adder so that later OpenCV versions can be executed in an external server.  
+OpenCV is a widely-used computer vision library with thousands of functions. OpenCV 1.0 has been ported to the EoT board. Additionally, functionality has been added so that later OpenCV versions can be executed in an external server.  
     
 [Read more](https://github.com/PruebasVisilab/limon/wiki/OpenCV)  
   
@@ -55,7 +55,7 @@ This application runs several examples using the libccv library.
 
 # Quirc  
 
-Quirc is a library for extracting and decoding QR codes from images. It is fast enough to be used with realtime video.  
+Quirc is a library for extracting and decoding QR codes from images. It is fast enough to be used with real time video.  
   
 [Read more](https://github.com/PruebasVisilab/limon/wiki/Quirc)  
 
