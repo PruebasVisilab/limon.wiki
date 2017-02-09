@@ -1,4 +1,4 @@
-**[[Home]]**  
+**[[EoT Software]]**  
   
 **[[OpenCV]]**
   
@@ -11,5 +11,5 @@
   
 **[[Quirc]]**  
   
-* [[Quirc Examples]] **-new-**
+* [[Quirc Examples]]
   
